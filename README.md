@@ -5,7 +5,7 @@
 > sur cohorte fixe (R1-bis), vulnérabilité au style (R3/R5/R6).
 
 Hackathon Compar:IA — ACSS Institute, Université Paris-Dauphine PSL — juin 2026.
-Équipe : Valentin Proux & coéquipier.
+Projet en équipe de deux. Note de 5 pages : [`paper/main.pdf`](paper/main.pdf).
 
 ---
 
