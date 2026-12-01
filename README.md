@@ -9,6 +9,8 @@ Hackathon Compar:IA — ACSS Institute, Université Paris-Dauphine PSL — juin 
 
 ---
 
+**État :** projet terminé (hackathon de juin 2026) : note de 5 pages, figures et pitch.
+
 ## Thèse
 
 > Compar:IA ne s'effondre pas et ne converge pas stylistiquement sur une cohorte
